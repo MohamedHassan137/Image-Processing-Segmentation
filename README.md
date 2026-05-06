@@ -104,3 +104,8 @@ From this project, you will understand:
 * Integrate deep learning (CNN-based segmentation)
 * Add performance comparison metrics
 * Build a simple GUI for interaction
+  
+# Author
+
+Mohamed Khallaf
+Computer Science Student | Data Science and AI
